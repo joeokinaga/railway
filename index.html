@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railways Game Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="menu-screen">
+
+        <h1 class="title">RAILWAYS</h1>
+        
+        <div >
+            <input id="nameInput" type="text" placeholder="WHO ARE YOU?">
+        </div>
+
+        <div id="buttons">
+            <div id="left-side">
+                <div id="difficulty-section">SET THE DIFFICULTY!</div>
+                <div id="difficulty-buttons">
+                    <button id="easy" class="difficulty-btn">5 x 5</button>
+                    <button id="hard" class="difficulty-btn">7 x 7</button>
+                </div>
+                <div id="difficulty-str">
+                    <div>EASY</div>
+                    <div>HARD</div>
+                </div>
+            </div>
+
+            <div id="right-side">
+                <button id="ruleButton" class="menu-btn">RULES</button>
+                <button id="startButton" class="menu-btn">START GAME</button>
+            </div>
+        </div>
+
+
+        <div id="warningDiv">
+            You have to "type your name" or "set the difficulty" to start a game!
+        </div>
+
+    </div>
+
+    <div id="game-screen">
+        <div id="left">
+            <h1 class="title">RAILWAYS</h1>
+            <div id="player-timer-section">
+                <div id="name-section">
+                    <div class="routeDesigner-elapsedTime">ROUTE DESIGNER:</div>
+                    <div id="playerName" class="playerName-timer"></div>
+                </div>
+
+                <div id="timer-section">
+                    <div class="routeDesigner-elapsedTime">ELAPSED TIME:</div>
+                    <div id="elapsedTime" class="playerName-timer">00:00</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="right">
+            <div id="divBoard"></div>
+        </div>
+    </div>
+
+    <div id="clear-screen">
+        <h1 id="gameClear">Game Clear!</h1>
+        <div id="clearTime-str">Clear Time</div>
+        <div id="clearTime">00:00</div>
+
+        <div id="leaderBoard-screen">
+            <h1 id="ranking">Ranking</h1>
+            <div class="leaderBoard-str">
+                <div id="playerRank">Rank</div>
+                <div id="clearPlayerName">Player Name</div>
+                <div id="playerClearTime">Time</div> 
+            </div>
+            <div id="leaderBoard"></div> 
+        </div>
+
+        <div id="buttonAfterClear">
+            <button id="goMenu" class="buttonsAfterClear">back to menu</button>
+        </div>
+    </div>
+
+    <div id="rule-screen">
+        <h1>Basic Rules</h1>
+        ・The game is played on a square grid (the size depends on the difficulty level: 5x5 for Easy, 7x7 for Hard).<br>
+        ・Railways are placed on the grid to create a circular loop that passes through all required cells.<br>
+        ・The railway must not cross or branch off and must pass through each cell only once.<br>
+
+        <h1>Types of Tiles</h1>
+        The game includes the following types of tiles, each with specific placement rules:<br>
+        
+        <h3>Empty Tile</h3>
+        ・Railways can be placed freely.<br>
+        ・The railway can extend in any of the three directions (excluding the direction it entered from).<br>
+
+        <h3>Bridge Tile</h3>
+        ・Railways can only be placed in the specified direction of the bridge.<br>
+        ・The railway must pass through in a straight line.<br>
+
+        <h3>Mountain Tile</h3>
+        ・When placing railways, the railway must turn 90 degrees to pass through.<br>
+        ・Two adjacent sides are impassable.<br>
+
+        <h3>Oasis Tile</h3>
+        Railways cannot be placed on these tiles.<br>
+
+        <h1>Controls</h1>
+        ・Left-click: Place a railway.<br>
+        ・Right-click: Rotate the railway.<br>
+
+        <br><br><br>
+        <button id="backToMenu">Back to Main Page</button>
+        <br><br><br>
+    </div>
+
+    <script src="boardData.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+
+body{
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    background-color: #e6e6d3;
+}
+
+
+/* menu-screen -------------------------------------------------------------- */
+
+
+
+#menu-screen{
+    text-align: center;
+    margin-top: 70px;
+    width: 600px; 
+}
+
+.title{
+    font-size: 100px; 
+    color: #e8ae5d;
+    margin: 20px;
+}
+
+#nameInput{
+    margin: 30px;
+    justify-content: center;
+}
+
+#nameInput{
+    font-size: 20px;
+    padding: 20px;
+    width: 80%;
+    border: 3px solid #ddae6c;
+    border-radius: 15px;
+}
+
+#nameInput::placeholder{
+    color: #f7d4a2;
+}
+
+#buttons{
+    display: flex;
+}
+
+#left-side{
+    background-color: white;
+    border: 3px solid #bdd0a4;
+    padding: 30px 20px;
+    border-radius: 15px;
+}
+
+#difficulty-section{
+    font-weight: bold;
+    font-size: 25px; 
+    color: #bdd0a4;
+    margin-bottom: 20px;
+}
+
+#difficulty-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.difficulty-btn{
+    background-color: white;
+    font-size: 25px; 
+    padding: 20px;
+    border: 3px solid #bdd0a4;
+    border-radius: 15px;
+    color: #bdd0a4;
+    width: 150px; 
+}
+
+#difficulty-str{
+    color:#bdd0a4;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    margin-top: 10px;
+}
+
+
+.difficulty-btn:hover{
+    background-color: #dce8d7;
+    color: black;
+}
+
+.menu-btn{
+    font-size: 21px; 
+    padding: 30px;
+    border: none;
+    border-radius: 15px;
+    border: 3px solid #787878;
+    background-color: #999a99;
+    color: white;
+    width: 210px;
+    margin: 15px;
+}
+
+.menu-btn:hover{
+    color: black;
+    background-color: #dce8d7;
+    border: 3px solid #9fb08a;
+
+}
+
+#warningDiv{
+    display: none;
+    margin-top: 20px;
+    border: 2px solid red;
+    border-radius: 15px;
+    background-color: pink;
+    color: red;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+/* game-screen -------------------------------------------------------------- */
+
+
+
+
+
+
+
+#game-screen{
+    display: flex;
+    display: none;
+    gap: 30px;
+}
+
+#divBoard div{
+    display: flex;
+}
+
+#player-timer-section{
+    background-color: white;
+    border-radius: 15px;
+    border: 3px solid #ddae6c;
+    margin-right: 30px;
+}
+
+.routeDesigner-elapsedTime{
+    font-size: 35px;
+    font-weight: bold;
+    color: #5c5d5c;
+    text-align: center;
+}
+
+.playerName-timer{
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#name-section{
+    border-bottom: 2px solid #e0caab;
+    margin: 20px;
+}
+
+
+
+
+
+
+
+
+
+/* clear-screen-------------------------------------------------------------- */
+
+
+
+
+
+#clear-screen{
+    display: none;
+    border-radius: 15px;
+    border: 3px solid #ddae6c;
+    background-color: white;
+    padding: 10px;
+    width: 500px;
+    position: absolute;
+    z-index: 10;
+}
+
+#gameClear{
+    text-align: center;
+    font-size: 50px;
+}
+
+#clearTime-str{
+    text-align: center;
+}
+
+#clearTime{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#buttonAfterClear{
+    display: flex;         
+    justify-content: center; 
+    gap: 100px;              
+    text-align: center;
+}
+
+#goMenu{
+    font-size: 20px;
+    border-radius: 5px;
+    border: 2px solid #787878;
+    background-color: #999a99;
+    color: white;
+    padding: 5px;
+}
+
+.buttonsAfterClear:hover{
+    color: black;
+    background-color: #dce8d7;
+    border: 2px solid #9fb08a;
+
+}
+
+
+
+/* leaderboard-screen -------------------------------------------------------------- */
+
+
+
+#ranking{
+    text-align: center;
+} 
+
+
+.leaderBoard-str{
+    border-radius: 15px;
+    background-color: white;
+    width: 400px;
+    padding: 10px;
+    margin-left: 45px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+#goMenu{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+
+/* rule-screen -------------------------------------------------------------- */
+
+
+
+#rule-screen{
+    display: none;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
